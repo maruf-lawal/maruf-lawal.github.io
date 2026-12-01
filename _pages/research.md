@@ -15,7 +15,7 @@ How do attitudes toward vaccination change during an epidemic, and how do those 
 
 #### Sexually transmitted infections
 
-With collaborators, I model syphilis transmission among men who have sex with men, including reinfection, two-stage treatment, and treatment failure ([_Frontiers in Public Health_, 2026](https://doi.org/10.3389/fpubh.2026.1841745)), and behavioral heterogeneity in chlamydia transmission using U.S. surveillance data.
+With collaborators, I model syphilis transmission among men who have sex with men, including reinfection, two-stage treatment, and treatment failure ([_Frontiers in Public Health_, 2026](https://doi.org/10.3389/fpubh.2026.1841745)), and behavioral heterogeneity in chlamydia transmission using U.S. surveillance data. To support this work, I built an [open, reproducible panel of reported syphilis and chlamydia cases]({{ '/software/' | relative_url }}) for U.S. states, D.C., and territories from 2000 to 2024, by year, sex, and age group, with Census population denominators.
 
 #### Optimal control of multi-species fisheries
 
