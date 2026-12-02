@@ -2,10 +2,20 @@
 layout: page
 permalink: /software/
 title: software & data
-description: Open datasets and code from my research, archived on Zenodo with DOIs.
+description: Open datasets, benchmarks, and code from my research, archived on Zenodo with DOIs.
 nav: true
 nav_order: 3
 ---
+
+#### State STI Forecast Benchmark
+
+<p class="post-meta">v1.0.0 · December 2026</p>
+
+An open benchmark for forecasts of annual reported syphilis and chlamydia cases in the 50 states and D.C., 1 to 3 years ahead. It fixes the forecasting task, the scored target years (2010–2023) and the scoring rules, and publishes baseline forecasts from five standard reference methods with their scores. A scoring script lets anyone score their own forecasts on the same targets. Reported values come from the surveillance panel below.
+
+<div class="publications"><ol class="bibliography"><li><div class="links">
+<a class="btn btn-sm z-depth-0" role="button" href="https://doi.org/10.5281/zenodo.24755670">Benchmark (DOI)</a>
+</div></li></ol></div>
 
 #### U.S. State Syphilis and Chlamydia Surveillance Panel, 2000–2024
 
