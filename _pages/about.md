@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Candidate in Mathematics, <a href='https://math.utk.edu/'>University of Tennessee, Knoxville</a>
+subtitle: Ph.D. in Mathematics, <a href='https://math.utk.edu/'>University of Tennessee, Knoxville</a>
 
 profile:
   align: right
@@ -25,7 +25,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a Ph.D. candidate in Mathematics at the **University of Tennessee, Knoxville**, advised by Prof. Suzanne Lenhart, with my degree expected in December 2026. I build mathematical models of infectious disease and ecological systems and use **optimal control**, **parameter estimation**, and **forecasting** to turn them into tools that support decisions in **public health** and **natural resource management**.
+I am a mathematical biologist with a Ph.D. in Mathematics from the **University of Tennessee, Knoxville** (December 2026), where I was advised by Prof. Suzanne Lenhart. I build mathematical models of infectious disease and ecological systems and use **optimal control**, **parameter estimation**, and **forecasting** to turn them into tools that support decisions in **public health** and **natural resource management**.
 
 My recent work includes compartmental models of vaccine hesitancy and syphilis transmission, an optimal control framework for multi-species fisheries in the Black Sea, and an ensemble forecasting approach that won the 2026 _Modeling the Invisible_ forecasting competition.
 

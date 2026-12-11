@@ -1,8 +1,8 @@
 # Content of the CV page (/cv/). The downloadable PDF is assets/pdf/Maruf_Lawal_CV.pdf.
 cv:
   name: Maruf A. Lawal
-  label: Ph.D. Candidate in Mathematics
-  email: mlawal@vols.utk.edu
+  label: Ph.D. in Mathematics
+  email: maruflawal07@gmail.com
   location: Knoxville, TN
   image: ""
   summary: Mathematical biologist working on infectious disease modeling, optimal control, and forecasting for public health and natural resource management.
@@ -22,7 +22,7 @@ cv:
         date: 2026
         highlights:
           - "Dissertation: Modeling COVID-19 Dynamics Incorporating Vaccine Hesitancy and An Optimal Control Framework for Multi-Species Harvesting in the Southern Black Sea"
-          - "Expected December 2026. Advisor: Prof. Suzanne Lenhart"
+          - "Conferred December 2026. Advisor: Prof. Suzanne Lenhart"
 
       - institution: University of Tennessee, Knoxville
         location: Knoxville, TN
@@ -43,7 +43,7 @@ cv:
         position: Graduate Teaching Associate
         location: Knoxville, TN
         start_date: 2022
-        end_date: present
+        end_date: 2026
       - company: University of Tennessee, Knoxville
         position: Graduate Teaching Assistant
         location: Knoxville, TN

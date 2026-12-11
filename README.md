@@ -57,12 +57,6 @@ If you only know the month, add `display_date: Dec 2026` under `inline: true`. T
 
 Add a square photo as `assets/img/prof_pic.jpg`, then in `_pages/about.md` set `image: prof_pic.jpg` under `profile:`.
 
-### When the PhD is conferred (December 2026)
-
-1. `_pages/about.md`: change the `subtitle:` line and the first sentence of the bio.
-2. `_data/cv.yml`: change `label:` and the Ph.D. "Expected December 2026" line.
-3. Add a news item; upload the new CV PDF.
-4. If your email changes: `_data/socials.yml` and `_data/cv.yml`.
 
 ## Content on hold
 
