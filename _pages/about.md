@@ -6,8 +6,8 @@ subtitle: Ph.D. in Mathematics, <a href='https://math.utk.edu/'>University of Te
 
 profile:
   align: right
-  image: # add a square photo to assets/img/ (e.g. prof_pic.jpg) and put its file name here
-  image_circular: false
+  image: prof_pic.jpg # square photo in assets/img/
+  image_circular: true
   more_info: >
     <p>Department of Mathematics</p>
     <p>University of Tennessee</p>
