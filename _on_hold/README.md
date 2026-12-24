@@ -3,6 +3,9 @@
 Content taken off the website in November 2026 until some open issues are resolved.
 Jekyll ignores folders whose names start with an underscore, so nothing here is on the site.
 
+Update Dec. 24, 2026: the Preprints section is active again with the new Research Square preprint
+(doi:10.21203/rs.3.rs-12229514/v1). preprint.bib below is the WITHDRAWN Preprints.org preprint; do not restore it.
+
 Update Dec. 2026: the Software & Data page is back with the new release
 (us-sti-surveillance-panel, doi:10.5281/zenodo.24721064). The old links in software.md below
 are deleted or private; do not restore them.

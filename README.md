@@ -60,7 +60,7 @@ Add a square photo as `assets/img/prof_pic.jpg`, then in `_pages/about.md` set `
 
 ## Content on hold
 
-The preprint and related text are off the site for now; see `_on_hold/README.md` to restore them.
+`_on_hold/` keeps material taken off the site in November 2026 (including the withdrawn Preprints.org preprint). It is not published and should not be restored as is; see `_on_hold/README.md`.
 
 ## Local customizations of the theme
 
